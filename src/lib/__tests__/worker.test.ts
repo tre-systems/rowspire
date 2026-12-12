@@ -28,8 +28,6 @@ const startedEvent = {
   player1: 'human',
   player2: 'search',
   startedBy: 'player2',
-  deviceId: '00000000-0000-4000-8000-000000000001',
-  sessionId: '00000000-0000-4000-8000-000000000002',
 };
 
 describe('Rowspire Worker', () => {
@@ -50,9 +48,9 @@ describe('Rowspire Worker', () => {
         'search',
         'player2',
         '',
-        startedEvent.deviceId,
-        startedEvent.sessionId,
-        '2',
+        '',
+        '',
+        '3',
       ],
       doubles: [1, 0],
     });

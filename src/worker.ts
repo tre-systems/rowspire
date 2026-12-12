@@ -1,5 +1,5 @@
 import { getCanonicalRedirectUrl } from './lib/canonical-host';
-import { parseUsagePayload, usageDataPoint } from './lib/usage';
+import { parseUsageEvent, usageDataPoint } from './lib/usage';
 
 const MAX_USAGE_BODY_BYTES = 512;
 const AUTOMATED_USER_AGENT =
@@ -83,7 +83,7 @@ async function recordUsage(request: Request, env: Env): Promise<Response> {
     return response(400, 'Invalid request');
   }
 
-  const event = parseUsagePayload(body);
+  const event = parseUsageEvent(body);
   if (!event) return response(400, 'Invalid request');
   if (!env.APP_USAGE) return response(503, 'Usage reporting unavailable');
 

@@ -173,10 +173,19 @@ summary:focus-visible {
   font-size: 1rem;
 }
 
+.game-privacy {
+  flex-basis: 100%;
+  max-width: 32rem;
+  color: var(--paper-faint);
+  text-align: center;
+}
+
 .app-links {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 1.5rem;
+  gap: 0.25rem 1.5rem;
   margin-top: 1.25rem;
   font-size: 0.82rem;
 }
