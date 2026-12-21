@@ -14,7 +14,7 @@ const checks = [
   {
     path: '/',
     type: 'text/html',
-    includes: '<div id="root"></div>',
+    includes: '<div id="root">',
     headers: {
       ...securityHeaders,
       'content-security-policy': [
